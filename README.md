@@ -76,4 +76,3 @@ No debe considerarse una herramienta de validación química para aplicaciones p
 
 Desarrollado por **Samuel Lozano Orona** como proyecto académico en el **Instituto Tecnológico de Durango**.
 
-Para su publicación en GitHub se organizó el código fuente y se omitieron archivos compilados y datos académicos personales. No se incluye material de clase de terceros.
